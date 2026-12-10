@@ -1,0 +1,10 @@
+*.bak
+*.pre-ui.bak
+*.tmp
+*.log
+.env
+.env.*
+deploy.local.*
+scratch/
+.DS_Store
+Thumbs.db

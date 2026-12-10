@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.sh text eol=lf
+*.uc text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.ps1 text eol=lf
+Makefile text eol=lf
+root/usr/share/rpcd/ucode/luci.mosdns text eol=lf
+root/etc/uci-defaults/99-luci-app-mosdns-ui text eol=lf
